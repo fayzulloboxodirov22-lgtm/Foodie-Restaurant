@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Delicious Food</title>
+    <link rel="stylesheet" href="/stayl.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">Foodie<span>.</span></a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#delivery">Delivery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#order-modal" class="nav-btn">Order Now</a>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <p class="orange-text">WELCOME TO FOODIE</p>
+
+                <h1>
+                    Taste the Tradition,
+                    <span>Served Fresh Daily</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover delicious meals made with fresh
+                    ingredients and prepared with love.
+                    Enjoy every bite with us!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#order-modal" class="primary-btn">
+                        Order Now
+                    </a>
+                    <a href="#about" class="secondary-btn">Learn More</a>
+                </div>
+
+                <p class="delivery-info">
+                    <span>●</span> Fresh food, fast delivery
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <!-- HERO RASMINI SHU YERGA QO'Y -->
+                <img src="./images/food1.jpg" alt="Delicious food">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="orange-text">OUR SPECIAL MENU</p>
+                <h2>Our Most Loved Dishes</h2>
+                <p>Discover our delicious and popular dishes.</p>
+            </div>
+
+            <div class="food-grid">
+
+                <div class="food-card">
+                    <img src="./images/food1.jpg" alt="Burger">
+                    <div class="food-info">
+                        <h3>Classic Burger</h3>
+                        <p>Fresh and delicious burger.</p>
+                        <div class="food-bottom">
+                            <strong>45 000 so'm</strong>
+                            <a href="#order-modal">Order</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <img src="./images/food2.jpg" alt="Pizza">
+                    <div class="food-info">
+                        <h3>Italian Pizza</h3>
+                        <p>Traditional Italian pizza.</p>
+                        <div class="food-bottom">
+                            <strong>65 000 so'm</strong>
+                            <a href="#order-modal">Order</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <img src="./images/food3.jpg" alt="Lavash">
+                    <div class="food-info">
+                        <h3>Special Lavash</h3>
+                        <p>Fresh and tasty lavash.</p>
+                        <div class="food-bottom">
+                            <strong>35 000 so'm</strong>
+                            <a href="#order-modal">Order</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <img src="./images/food4.jpg" alt="Salad">
+                    <div class="food-info">
+                        <h3>Fresh Salad</h3>
+                        <p>Healthy vegetable salad.</p>
+                        <div class="food-bottom">
+                            <strong>30 000 so'm</strong>
+                            <a href="#order-modal">Order</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="delivery" id="delivery">
+        <div class="container delivery-content">
+
+            <div class="delivery-image">
+                <!-- YETKAZIB BERISH RASMINI QO'Y -->
+                <img src="./images/delivery.jpg" alt="Food delivery">
+            </div>
+
+            <div class="delivery-text">
+                <p class="orange-text">FAST DELIVERY</p>
+                <h2>We Deliver Hot Food to Your Door</h2>
+
+                <p>
+                    Enjoy your favorite meals at home.
+                    We prepare fresh food and deliver it
+                    directly to your door.
+                </p>
+
+                <a href="#contact" class="primary-btn">Order Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <p class="orange-text">ABOUT US</p>
+            <h2>Welcome to Foodie</h2>
+            <p>
+                We believe that good food brings people together.
+                Our goal is to serve fresh and delicious meals.
+            </p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Phone: +998 90 000 00 00</p>
+            <p>Address: Tashkent, Uzbekistan</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Foodie. All Rights Reserved.</p>
+    </footer>
+
+
+
+    <div class="modal" id="order-modal">
+        <div class="modal-box">
+
+            <a href="#menu" class="close">×</a>
+
+            <h2>Buyurtma berish</h2>
+            <p>Ma'lumotlaringizni kiriting</p>
+
+            <form>
+                <input type="text" placeholder="Ismingiz" required>
+
+                <div class="phone-row">
+                    <select id="country-code">
+                        <option value="+998" selected>🇺🇿 +998</option>
+                        <option value="+7">🇷🇺 +7</option>
+                        <option value="+1">🇺🇸 +1</option>
+                        <option value="+44">🇬🇧 +44</option>
+                        <option value="+90">🇹🇷 +90</option>
+                        <option value="+971">🇦🇪 +971</option>
+                    </select>
+
+                    <input type="tel" id="phone" placeholder="901234567" inputmode="numeric" pattern="[0-9]{9}"
+                        maxlength="9" required>
+                </div>
+
+                <div class="location-box">
+                    <input type="text" id="address" placeholder="Manzilingizni yozing" required>
+
+                    <button type="button" id="location-btn">
+                        📍 Joylashuvimni aniqlash
+                    </button>
+
+                    <p id="location-result"></p>
+                    <a id="map-link" target="_blank"></a>
+                </div>
+
+                <select required>
+                    <option value="">Taomni tanlang</option>
+                    <option>Burger</option>
+                    <option>Pizza</option>
+                    <option>Lavash</option>
+                    <option>Salat</option>
+                </select>
+
+                <input type="number" min="1" value="1" placeholder="Soni">
+
+                <button type="submit">Buyurtma berish</button>
+            </form>
+
+        </div>
+    </div>
+    <script>
+        const phone = document.getElementById("phone");
+        const form = document.querySelector(".modal-box form");
+
+        // Faqat raqam kiritish
+        phone.addEventListener("input", function () {
+            this.value = this.value.replace(/\D/g, "").slice(0, 9);
+        });
+
+        // Navigator orqali joylashuvni aniqlash
+        const locationBtn = document.getElementById("location-btn");
+        const address = document.getElementById("address");
+        const result = document.getElementById("location-result");
+        const mapLink = document.getElementById("map-link");
+
+        locationBtn.addEventListener("click", function () {
+            if (!navigator.geolocation) {
+                result.textContent = "Brauzeringiz joylashuvni aniqlay olmaydi.";
+                return;
+            }
+
+            result.textContent = "Joylashuv aniqlanmoqda...";
+
+            navigator.geolocation.getCurrentPosition(
+                function (position) {
+                    const lat = position.coords.latitude;
+                    const lon = position.coords.longitude;
+
+                    address.value = `${lat}, ${lon}`;
+                    result.textContent = "Joylashuvingiz aniqlandi!";
+
+                    mapLink.href =
+                        `https://www.google.com/maps?q=${lat},${lon}`;
+
+                    mapLink.textContent = "Xaritada ko‘rish";
+                },
+                function () {
+                    result.textContent =
+                        "Joylashuv aniqlanmadi. Ruxsatni tekshiring.";
+                }
+            );
+        });
+
+        // Demo buyurtma
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            alert("Buyurtmangiz qabul qilindi! Rahmat 😊");
+
+            form.reset();
+            result.textContent = "";
+            mapLink.textContent = "";
+            window.location.hash = "menu";
+        });
+    </script>
+
+</body>
+
+</html>
